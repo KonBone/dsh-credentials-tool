@@ -1,0 +1,6 @@
+# @konbone/dsh-credentials-tool: the Host row registers request_secret and the
+# secretRequests Remote service. The browser half ships through
+# exports["./client"], discovered from the package.json dsh.client declaration.
+- insert:
+    - id: credentials-tool
+      name: '@konbone/dsh-credentials-tool'

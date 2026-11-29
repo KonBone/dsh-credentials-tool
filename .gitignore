@@ -1,0 +1,18 @@
+# Dependencies and local links
+node_modules
+
+# Local diagnostics
+*.log
+
+# OS noise
+.DS_Store
+
+# Pasted chat attachments that land in the repository root
+/*.png
+
+# Build output (run `npm run build` before installing or toggling)
+lib/
+
+# Tool caches
+.npm-cache
+.npm-logs

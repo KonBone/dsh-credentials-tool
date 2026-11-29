@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Secret request tool",
+    "description": "Lets the agent ask the user for a secret and store it under a credential reference. The value never reaches the model; the tool returns only the reference name."
+  }
+}
